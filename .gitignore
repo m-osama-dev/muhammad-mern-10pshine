@@ -2,8 +2,6 @@
 node_modules/
  
 # Environment variables
-.env
-.env.*
 !.env.example
 
 # Build output
@@ -19,8 +17,8 @@ coverage/
 
 # Editor/OS files
 .DS_Store
-.vscode/
 *.swp
 
 # Vite cache
 .vite/
+config.bat
