@@ -1,11 +1,11 @@
 {
   "name": "inkwell-frontend",
   "version": "1.0.0",
-  "description": "Inkwell Notes App — React + Vite + Tailwind v4",
+  "description": "Inkwell Notes App \u2014 React + Vite + Tailwind v4",
   "type": "module",
   "scripts": {
-    "dev": "vite",
-    "build": "vite build",
+    "dev": "node init && vite",
+    "build": "node init && vite build",
     "preview": "vite preview",
     "test": "jest"
   },
