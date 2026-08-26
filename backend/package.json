@@ -4,8 +4,8 @@
   "description": "Backend for the Notes App - Express, MongoDB, JWT, Pino",
   "main": "src/server.js",
   "scripts": {
-    "start": "node src/server.js",
-    "dev": "nodemon src/server.js",
+    "start": "node init && node src/server.js",
+    "dev": "node init && nodemon src/server.js",
     "test": "mocha test/**/*.test.js --timeout 20000 --exit",
     "test:coverage": "c8 --all --src src --reporter=text --reporter=lcov npm test"
   },
